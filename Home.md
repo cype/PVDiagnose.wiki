@@ -10,11 +10,11 @@ Welcome to the PVDiagnose wiki!
 * Get map of your house
 * Choose roof
 * Enter PV installation params
-** m2 (or kWp)
-** 12 months of production data
+  * m2 (or kWp)
+  * 12 months of production data
 * Result
-** Ok / not ok
-** Monthly comparison of actual vs. optimal
+  * Ok / not ok
+  * Monthly comparison of actual vs. optimal
  
 
 # Links Misc
