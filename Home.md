@@ -25,6 +25,7 @@ Welcome to the PVDiagnose wiki!
 * http://www.repowermap.org/index.php?ln=de#inhalttab (Map of PV installations)
 * https://pvwatts.nrel.gov/pvwatts.php (PV Health check tool)
 * https://data.open-power-system-data.org/renewable_power_plants/ (List of PV installations)
+* https://www.energieschweiz.ch/page/de-ch/solarrechner/?SYSTEM=1&TECHNOLOGIE=1&POSTLEITZAHL=8953&X=251490&Y=673248&ADRESSE=Ueberlandstrasse%202d%20&NEIGUNG=0&AUSRICHTUNG=-180&BEDARF_WARMWASSER=48691&FLAECHE=282 (Rentability)
 
 # Data 
 * Ueberlandstrasse 2d, 8953 Dietikon: 
