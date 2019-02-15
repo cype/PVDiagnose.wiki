@@ -18,8 +18,7 @@ Welcome to the PVDiagnose wiki!
  
 
 # Screens
-![](comparison.png)
-
+https://github.com/cype/PVDiagnose/blob/master/comparison.png
 
 # Links Misc
 * http://www.repowermap.org/index.php?ln=de#inhalttab (Map of PV installations)
