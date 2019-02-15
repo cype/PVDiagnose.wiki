@@ -17,7 +17,7 @@ Welcome to the PVDiagnose wiki!
 ** Monthly comparison of actual vs. optimal
  
 
-
-
-
-Links:
+# Links Misc
+* http://www.repowermap.org/index.php?ln=de#inhalttab (Map of PV installations)
+* https://pvwatts.nrel.gov/pvwatts.php (PV Health check tool)
+* https://data.open-power-system-data.org/renewable_power_plants/ (List of PV installations)
