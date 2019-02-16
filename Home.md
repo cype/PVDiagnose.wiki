@@ -22,7 +22,7 @@ The app looks up the estimations from [sonnendach](https://www.uvek-gis.admin.ch
 
 # Screens
 
-![Working Prototype](http://energy-data-hackdays-d.s3-website.eu-central-1.amazonaws.com/)
+[Working Prototype](http://energy-data-hackdays-d.s3-website.eu-central-1.amazonaws.com/)
 
 ### First prototype
 (1) the user [input interface](http://energy-data-hackdays-d.s3-website.eu-central-1.amazonaws.com/)
