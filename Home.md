@@ -26,8 +26,10 @@ Input
 ![](https://github.com/cype/PVDiagnose/blob/master/input.png)
 
 Output
-### Comparison to a test system
 ![](https://github.com/cype/PVDiagnose/blob/master/output.png)
+
+### Comparison to a test system
+![](https://github.com/cype/PVDiagnose/blob/master/comparison.png)
 
 
 # Links Misc
