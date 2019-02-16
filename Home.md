@@ -22,13 +22,17 @@ The app looks up the estimations from [sonnendach](https://www.uvek-gis.admin.ch
 
 # Screens
 ### First prototype
-Input
+(1) the user [input interface](http://energy-data-hackdays-d.s3-website.eu-central-1.amazonaws.com/)
+
 ![](https://github.com/cype/PVDiagnose/blob/master/input.png)
 
-Output
+
+(2) the [output results](http://energy-data-hackdays-d.s3-website.eu-central-1.amazonaws.com/results.html)
+
 ![](https://github.com/cype/PVDiagnose/blob/master/output.png)
 
 ### Comparison to a test system
+We tested our workflow on data from various systems. The following plots shows a comparison between the actual production (`measured`) of a PV system and the data from sonnendach.  
 ![](https://github.com/cype/PVDiagnose/blob/master/comparison.png)
 
 ![](https://github.com/cype/PVDiagnose/blob/master/comparison_stats.png)
