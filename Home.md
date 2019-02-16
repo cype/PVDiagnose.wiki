@@ -38,6 +38,8 @@ We tested our workflow on data from various systems. The following plots shows a
 To determine if the system is **not** working properly we perform statistical significance tests, assuming that the measurements and reference data from sonnendach are normally distributed. Below an illustration of the concept, showing the relation between `measured` (i.e. `Gesamt-Stromerzeugnung`) and sonnendach, with a linear regression and confidence intervals.
 
 ![](https://github.com/cype/PVDiagnose/blob/master/comparison_stats.png)
+
+# Possible extensions
 ## Data
 * Allowing automated / continous data input (similar to sonnenertrag.eu). This would enable warnings.
 * Historic data of real installations to identifiy the variance and detect outliers
