@@ -33,6 +33,7 @@ The app looks up the estimations from [sonnendach](https://www.uvek-gis.admin.ch
 (2) the [output results](http://energy-data-hackdays-d.s3-website.eu-central-1.amazonaws.com/results.html)
 
 ![](https://github.com/cype/PVDiagnose/blob/master/output.png)
+![](https://github.com/cype/PVDiagnose/blob/master/results2_diagnosis.png)
 
 ### Comparison to a test system
 We tested our workflow on data from various systems. The following plots shows a comparison between the actual production (`measured`) of a PV system and the data from sonnendach. As shown below differences vary month to month and amount to 4.53 kWh/m2 is this case.
