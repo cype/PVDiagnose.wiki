@@ -31,6 +31,8 @@ Output
 ### Comparison to a test system
 ![](https://github.com/cype/PVDiagnose/blob/master/comparison.png)
 
+![](https://github.com/cype/PVDiagnose/blob/master/comparison_stats.png)
+
 
 # Links Misc
 * [Map of PV installations](http://www.repowermap.org/index.php?ln=de#inhalttab)
