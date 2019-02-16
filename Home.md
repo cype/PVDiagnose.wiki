@@ -14,7 +14,16 @@ The app looks up the estimations from [sonnendach](https://www.uvek-gis.admin.ch
 2. Status: ok or not ok
 3. Monthly comparison of actual vs. reference as a bar chart 
 
+# Methods and tools
+
+* web app running on amazon s3
+* basic statistics
+* visualization with d3.js
+
 # Screens
+### First prototype
+
+### Comparison to a test system
 ![](https://github.com/cype/PVDiagnose/blob/master/comparison.png)
 
 
