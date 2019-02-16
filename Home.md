@@ -1,21 +1,19 @@
-Welcome to the PVDiagnose wiki!
-
 # General Idea
-* Simple App for small scale PV installation owners to check if their installation is healthy.
-* Comparison Data is comes from http://api3.geo.admin.ch/ / https://www.uvek-gis.admin.ch/BFE/sonnendach/?lang=de
+The performance of solar photovoltaic (PV) systems can degrade over time, we aim to provide a tool to check the performance their performance. The user should input location, specifications of the system and its location. Out app will then diagnose if the performance if acceptable.
 
-# MVP
-* Enter address
-* Enter PV size
-* Capacity kWp
-* Enter PV installation params
-  * m2 (or kWp)
-  * 12 months of production data
-* Result
-  * Location on map
-  * Status: ok or not ok
-  * Monthly comparison of actual vs. reference as a bar chart
- 
+We created a web app that allows users to check the status of their solar installations by evaluating if the energy production is at a normal state. Our application aims at providing a quick verification of the monthly energy production of roof top solar panels. The user will provide the following input:
+
+1. Location of the solar panel: address
+2. Size of PV: area in m2
+3. Capacity kWp
+4. 12 months of production data
+  
+The app looks up the estimations from [sonnendach](https://www.uvek-gis.admin.ch/BFE/sonnendach/?lang=de), compares the the input and returns:  
+
+1. Location on map
+2. Status: ok or not ok
+3. Monthly comparison of actual vs. reference as a bar chart 
+
 # Screens
 ![](https://github.com/cype/PVDiagnose/blob/master/comparison.png)
 
