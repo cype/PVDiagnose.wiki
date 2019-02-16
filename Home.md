@@ -61,6 +61,7 @@ To determine if the system is **not** working properly we perform statistical si
 * Providing the service as a subscription with warnings
 
 # Links Misc
+* [sonnendach docs](http://www.bfe.admin.ch/php/modules/publikationen/stream.php?extlang=de&name=de_889927141.pdf&endung=Solarpotentialanalyse%20f%FCr%20Sonnendach.ch)
 * [Map of PV installations](http://www.repowermap.org/index.php?ln=de#inhalttab)
 * [PV Health check tool](https://pvwatts.nrel.gov/pvwatts.php)
 * [List of PV installations](https://data.open-power-system-data.org/renewable_power_plants)
