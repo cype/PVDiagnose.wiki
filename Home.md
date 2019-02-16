@@ -22,9 +22,12 @@ The app looks up the estimations from [sonnendach](https://www.uvek-gis.admin.ch
 
 # Screens
 ### First prototype
+Input
+![](https://github.com/cype/PVDiagnose/blob/master/input.png)
 
+Output
 ### Comparison to a test system
-![](https://github.com/cype/PVDiagnose/blob/master/comparison.png)
+![](https://github.com/cype/PVDiagnose/blob/master/output.png)
 
 
 # Links Misc
