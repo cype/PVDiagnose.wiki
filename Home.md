@@ -26,7 +26,7 @@ Welcome to the PVDiagnose wiki!
 * [List of PV installations](https://data.open-power-system-data.org/renewable_power_plants)
 * [Rentability](https://www.energieschweiz.ch/page/de-ch/solarrechner/?SYSTEM=1&TECHNOLOGIE=1&POSTLEITZAHL=8953&X=251490&Y=673248&ADRESSE=Ueberlandstrasse%202d%20&NEIGUNG=0&AUSRICHTUNG=-180&BEDARF_WARMWASSER=48691&FLAECHE=282)
 * [sonnenertrag](https://www.sonnenertrag.eu/)
+* [vei](https://github.com/birdie82/vein)
 
 # Data 
-* Ueberlandstrasse 2d, 8953 Dietikon: 
-'https://api3.geo.admin.ch//rest/services/api/MapServer/identify?geometryType=esriGeometryPoint&returnGeometry=true&layers=all:ch.bfe.solarenergie-eignung-daecher&geometry=673231.9176139832,251450.94975280762&mapExtent=673156.3032021042,251430.70816415633,673284.8032021042,251520.70816415633&imageDisplay=514,360,96&tolerance=1&order=distance&lang=de
+* Ueberlandstrasse 2d, 8953 Dietikon: [here](https://api3.geo.admin.ch//rest/services/api/MapServer/identify?geometryType=esriGeometryPoint&returnGeometry=true&layers=all:ch.bfe.solarenergie-eignung-daecher&geometry=673231.9176139832,251450.94975280762&mapExtent=673156.3032021042,251430.70816415633,673284.8032021042,251520.70816415633&imageDisplay=514,360,96&tolerance=1&order=distance&lang=de)
