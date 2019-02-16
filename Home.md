@@ -43,7 +43,7 @@ To determine if the system is **not** working properly we perform statistical si
 
 ![](https://github.com/cype/PVDiagnose/blob/master/comparison_stats.png)
 
-For the details of the statistical testing see [pdffile](https://github.com/cype/PVDiagnose/blob/master/statistics.pdf)
+For the details of the statistical testing see [here](https://github.com/cype/PVDiagnose/blob/master/statistics.pdf)
 
 # Possible extensions
 ## Data
