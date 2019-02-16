@@ -66,6 +66,7 @@ To determine if the system is **not** working properly we perform statistical si
 * [sonnenertrag](https://www.sonnenertrag.eu/)
 * [vei](https://github.com/birdie82/vein)
 * [vei-homeenergy](https://github.com/birdie82/homeenergy)
+* [solar radiation databases](https://photovoltaic-software.com/principle-ressources/solar-radiation-databases)
 # Data 
 * Ueberlandstrasse 2d, 8953 Dietikon: [here](https://api3.geo.admin.ch//rest/services/api/MapServer/identify?geometryType=esriGeometryPoint&returnGeometry=true&layers=all:ch.bfe.solarenergie-eignung-daecher&geometry=673231.9176139832,251450.94975280762&mapExtent=673156.3032021042,251430.70816415633,673284.8032021042,251520.70816415633&imageDisplay=514,360,96&tolerance=1&order=distance&lang=de)
 
