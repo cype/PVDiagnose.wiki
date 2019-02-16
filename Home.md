@@ -38,7 +38,25 @@ We tested our workflow on data from various systems. The following plots shows a
 To determine if the system is **not** working properly we perform statistical significance tests, assuming that the measurements and reference data from sonnendach are normally distributed. Below an illustration of the concept, showing the relation between `measured` (i.e. `Gesamt-Stromerzeugnung`) and sonnendach, with a linear regression and confidence intervals.
 
 ![](https://github.com/cype/PVDiagnose/blob/master/comparison_stats.png)
+## Data
+* Allowing automated / continous data input (similar to sonnenertrag.eu). This would enable warnings.
+* Historic data of real installations to identifiy the variance and detect outliers
+* Collecting feedback of users if the prediction was correct, after they had a professional check. This would allow learning and finetuning the 
 
+## Frontend
+* Bulk check of installations for companies (e.g. utilities) 
+* Provide adresses for local provessional services to do a detail check
+* Gamification: comparing to neighbours / similar PV installations
+* Adding estimates on the rentability of the installation (e.g. use http://www.vese.ch/pvtarif/ / https://www.statista.com/statistics/216791/price-for-photovoltaic-cells-and-modules/)
+
+## Logic
+* Historic comparison. Currently sonnendach only provides the last 12months. 
+* Adding the age of the installations to take into account the natural degrading of panels (e.g. 0.8% per year)
+* Finetuning benchmart algorithm to take into account installation specifics (e.g. paneltype, converter, wirkungsgrad). 
+* Take into account shading effects of for example trees
+
+## Business
+* Providing the service as a subscription with warnings
 
 # Links Misc
 * [Map of PV installations](http://www.repowermap.org/index.php?ln=de#inhalttab)
