@@ -35,7 +35,7 @@ The app looks up the estimations from [sonnendach](https://www.uvek-gis.admin.ch
 We tested our workflow on data from various systems. The following plots shows a comparison between the actual production (`measured`) of a PV system and the data from sonnendach. As shown below differences vary month to month and amount to 4.53 kWh/m2 is this case.
 ![](https://github.com/cype/PVDiagnose/blob/master/comparison.png)
 
-To determine if the system is **not** working properly we perform statistical significance tests, assuming that the measurements and reference data from sonnendach are normally distributed. Below an illustration of the concept, showing the relation between `measured` (i.e. `Gesamt-Stromerzeugnung`) and sonnendach, with a linear regression and confidence intervals.
+To determine if the system is **not** working properly we perform statistical significance tests, assuming that the measurements and reference data from sonnendach are normally distributed. Below an illustration of the concept, showing the relation between `measured` (i.e. `Gesamt-Stromerzeugnung`) and sonnendach, with a linear regression and confidence intervals. These intervals and comparisons with neighbours could then be used to flag those months that are significantly outside a reasonable performance.
 
 ![](https://github.com/cype/PVDiagnose/blob/master/comparison_stats.png)
 
