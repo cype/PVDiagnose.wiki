@@ -10,15 +10,16 @@ We created a web app that allows users to check the status of their solar instal
   
 The app looks up the estimations from [sonnendach](https://www.uvek-gis.admin.ch/BFE/sonnendach/?lang=de), compares the the input with the reference values and returns:  
 
-1. Location on map
+1. Location on map (*)
 2. Status: ok or not ok
 3. Monthly comparison of actual vs. reference values as a bar chart 
 
+(*) - this is currently broken due to CORS (likely), but [results1.html](http://energy-data-hackdays-d.s3-website.eu-central-1.amazonaws.com/results1.html) still shows is a demo page
 # Methods and tools
 
-* web app running on amazon s3
+* web app running on AWS S3 (HTML, CSS, JS) and REST interface built on API GW + Lambda (Python 3.6) 
 * basic statistics
-* visualization with d3.js
+* web-based chart(s) using nv.d3.js
 
 # Screens
 
